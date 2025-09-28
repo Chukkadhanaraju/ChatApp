@@ -264,7 +264,7 @@ This detailed chat interface is built to handle multiple message formats, ensuri
 
 This project was developed by:
 
-[@05HarshaVardhan](https://github.com/05HarshaVardhan)
+[@Chukkadhanaraju](https://github.com/Chukkadhanaraju)
 
 ---
 
